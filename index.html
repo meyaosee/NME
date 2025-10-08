@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>General  Énergie - Photovoltaïque & Solutions Durables</title>
+  <link rel="stylesheet" href="home.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="om.jpg" alt="logo" width="36" height="36">
+      <span class="brand-title ms-2">General Énergie</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="Travail.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="projet.html">Projets</a></li>
+        <li class="nav-item"><a class="nav-link" href="Nouvelles.html">Nouvelles</a></li>
+        <li class="nav-item"><a class="nav-link" href="expert.html">Nos Experts</a></li>
+        <li class="nav-item mt-2 mt-lg-0">
+          <a class="btn btn-devis w-100 w-lg-auto" href="compte.html">Demander un devis</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- HERO -->
+  <header id="hero">
+    <div class="background-slide active" style="background-image:url('https://images.unsplash.com/photo-1584270354949-c26b0d5b3c91?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="background-slide" style="background-image:url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="background-slide" style="background-image:url('https://images.unsplash.com/photo-1558449033-02aeca1c8e0e?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="background-slide" style="background-image:url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1600&q=80');"></div>
+    <div class="background-slide" style="background-image:url('https://images.unsplash.com/photo-1528901166007-3784c7dd3653?auto=format&fit=crop&w=1600&q=80');"></div>
+
+    <div class="overlay"></div>
+
+    <div class="hero-inner" data-aos="fade-up">
+      <h1 class="animate__animated animate__fadeInDown">L'énergie solaire pour un avenir durable</h1>
+      <p class="lead animate__animated animate__fadeInUp">Conception • Installation • Maintenance • Recyclage — Solutions complètes pour particuliers, entreprises et collectivités.</p>
+      <div class="actions">
+        <a class="btn btn-lg btn-light me-2" href="contact.html">Nos services</a>
+        <a class="btn btn-lg btn-devis" href="compte.html">Demander un devis</a>
+      </div>
+      <!-- quick synthèse photos under hero -->
+      <div class="row mt-4 gx-2 justify-content-center">
+        <div class="col-auto">
+          <small class="text-light">Synthèse :</small>
+          <div class="d-flex gap-2 mt-1">
+            <img src="om.jpg" alt="" style="width:80px;height:50px;object-fit:cover;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.3)">
+            <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=120&q=60" alt="" style="width:80px;height:50px;object-fit:cover;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.3)">
+            <img src="om.jpg" alt="" style="width:80px;height:50px;object-fit:cover;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.3)">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES (6) -->
+  <section id="services">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <h2 class="title-section"> Services </h2>
+        <p class="lead">Notre société d’énergie solaire propose l’installation, la maintenance, la consultation, le financement, la surveillance, le stockage d’énergie, l’intégration au réseau, l’optimisation.</p>
+      </div>
+
+      <div class="row g-4 services">
+        <!-- Service 1 -->
+        <div class="col-md-4" data-aos="fade-up">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-house"></i></div>
+              <div>
+                <h5 class="mb-0">Installation</h5>
+                <small class="text-muted">Installations sur maisons et logements</small>
+              </div>
+            </div>
+            <p>Installation de panneaux solaires et d’équipements connexes dans des lieux résidentiels, commerciaux ou industriels.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-industry"></i></div>
+              <div>
+                <h5 class="mb-0">Entretien</h5>
+                <small class="text-muted">Projets grande échelle</small>
+              </div>
+            </div>
+            <p>Entretien et réparation réguliers des systèmes solaires pour assurer des performances et une longévité optimales.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-building"></i></div>
+              <div>
+                <h5 class="mb-0">Conception du système</h5>
+                <small class="text-muted">Bureaux, commerces, centres</small>
+              </div>
+            </div>
+            <p>Personnalisation des solutions solaires en fonction des besoins énergétiques, des conditions du site et des objectifs d’efficacité.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="240">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div>
+                <h5 class="mb-0">Conseil en énergie</h5>
+                <small class="text-muted">Surveillance & contrats</small>
+              </div>
+            </div>
+            <p>Conseils sur l’utilisation de l’énergie, les économies et la façon dont l’énergie solaire peut s’intégrer dans les stratégies énergétiques globales.</p>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="320">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <div>
+                <h5 class="mb-0">Financement</h5>
+                <small class="text-muted">Pose & raccordement</small>
+              </div>
+            </div>
+            <p>Offrir des options de financement des installations solaires, telles que des prêts, des baux ou des contrats d’achat d’électricité (PPA).</p>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="card p-4 h-100">
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 service-icon"><i class="fa-solid fa-recycle"></i></div>
+              <div>
+                <h5 class="mb-0">Analyse de faisabilité</h5>
+                <small class="text-muted">Fin de vie panneaux</small>
+              </div>
+            </div>
+            <p>Analyser la viabilité de l’énergie solaire pour un endroit spécifique, y compris des facteurs tels que l’exposition au soleil, l’orientation du toit.</p>
+          </div>
+        </div>
+      </div> <!-- row -->
+    </div>
+                <a class="btn btn-outline-primary" href="Travail.html">Plus d'infos</a>
+  </section>
+
+  <!-- ENERGIE (stats) -->
+  <section id="energie">
+    <div class="container text-center">
+      <div data-aos="fade-up">
+        <h2 class="title-section text-white">L'énergie en chiffres</h2>
+        <p class="text-white-50">Rejoignez ENERGI pour diriger l’avenir de l’énergie renouvelable avec des solutions solaires innovantes. Contribuer à la durabilité et à l’épanouissement professionnel.</p>
+         <h2 class="title-section text-white">Cleunn Power</h2>
+         <p class="text-white-50">Alimenter l’avenir avec de l’énergie solaire propre et renouvelable. Rejoignez-nous pour un avenir meilleur et durable.</p>
+      </div>
+
+      <div class="row mt-4 gx-5">
+        <div class="col-md-4 text-center" data-aos="zoom-in">
+          <div class="stat-number" id="stat1">0</div>
+          <p class="text-white-50">Rendements financiers</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="120">
+          <div class="stat-number" id="stat2">0</div>
+          <p class="text-white-50">Performances du système</p>
+        </div>
+        <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="240">
+          <div class="stat-number" id="stat3">0</div>
+          <p class="text-white-50">Taux d’adoption</p>
+        </div>
+      </div>
+       <div class="col-md-4 text-center" data-aos="zoom-in" data-aos-delay="240">
+          <div class="stat-number" id="stat4">0</div>
+          <p class="text-white-50">Croissance de la clientèle</p>
+        </div>
+    </div>
+  </section>
+  <!-- SECTION PRÉSENTATION -->
+  <section id="apropos">
+    <div class="container">
+        <h2 class="title-section">Qui somme nous? </h2>
+      <div class="row align-items-center gx-5">
+         <div class="col-lg-6" data-aos="fade-left">
+          <img id="aproposImg" class="img-slide" src="pn.jpg" alt="À propos image">
+        </div>
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2 class="title-section">Géneral Énergie </h2>
+          <p class="lead">Découvrez comment nos solutions solaires innovantes peuvent transformer votre consommation d’énergie, réduire les coûts et promouvoir la durabilité environnementale.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- A PROPOS with 3 changing images and title -->
+  <section id="apropos">
+    <div class="container">
+      <div class="row align-items-center gx-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h2 class="title-section">À propos de Géneral Énergie </h2>
+          <p class="lead">Depuis 2001, nous concevons des systèmes photovoltaïques performants et durables — de la consultation à la maintenance.</p>
+          <ul>
+            <li>Conception sur mesure</li>
+            <li>Composants certifiés</li>
+            <li>Suivi & maintenance 24/7</li>
+          </ul>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <img id="aproposImg" class="img-slide" src="pn.jpg" alt="À propos image">
+          <h5 class="mt-3" id="aproposTitle">Installation résidentielle récente</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MECANISME (4 cases) -->
+  <section id="mecanisme">
+       <h2 class="title-section text-white" data-aos="fade-up">processus</h2>
+    <div class="container text-center">
+      <h2 class="title-section text-white" data-aos="fade-up">Comment ça marche</h2>
+      <p class="text-white-50" data-aos="fade-up" data-aos-delay="120">Le processus comprend l’évaluation du site, la conception du système, l’installation, le raccordement au réseau, la maintenance, la surveillance et le support client.</p>
+
+      <div class="row mt-4 g-4">
+        <div class="col-md-3" data-aos="flip-left">
+          <div class="icon-box">
+            <i class="fa-solid fa-sun fa-3x mb-3"></i>
+            <h5>Collection Lumière du soleil</h5>
+            <p>Les panneaux solaires, également appelés panneaux photovoltaïques (PV), sont installés sur les toits ou à d’autres endroits appropriés pour capter la lumière du soleil .</p>
+          </div>
+        </div>
+
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="120">
+          <div class="icon-box">
+            <i class="fa-solid fa-layer-group fa-3x mb-3"></i>
+            <h5>Absorption Photos</h5>
+            <p>Lorsque la lumière du soleil frappe les cellules solaires, les photons (particules de lumière) sont absorbés par le matériau semi-conducteur.</p>
+          </div>
+        </div>
+
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="240">
+          <div class="icon-box">
+            <i class="fa-solid fa-atom fa-3x mb-3"></i>
+            <h5>Mouvement des électrons</h5>
+            <p>L’énergie des photons absorbés provoque l’excitation des électrons et leur déplacement à travers le matériau semi-conducteur.</p>
+          </div>
+        </div>
+
+        <div class="col-md-3" data-aos="flip-left" data-aos-delay="360">
+          <div class="icon-box">
+            <i class="fa-solid fa-bolt fa-3x mb-3"></i>
+            <h5>Mouvement</h5>
+            <p>Le flux génère un courant électrique utilisable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE (10+ photos auto change) -->
+  <section id="galerie">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <h2 class="title-section">Galerie</h2>
+        <p class="lead">Exemples d'installations — faites défiler automatiquement</p>
+      </div>
+
+      <div class="gallery-wrap" data-aos="fade-up">
+        <div class="gallery-track" id="galleryTrack">
+          <!-- 10+ images (full width items) -->
+          <div class="gallery-item"><img src="m.jpg" alt=""><div class="gallery-caption">Toiture résidentielle • Tunisie</div></div>
+          <div class="gallery-item"><img src="om.jpg" alt=""><div class="gallery-caption">Installation commerciale</div></div>
+          <div class="gallery-item"><img src="pn.jpg" alt=""><div class="gallery-caption">Parc solaire</div></div>
+          <div class="gallery-item"><img src="om.jpg" alt=""><div class="gallery-caption">Montage structure</div></div>
+          <div class="gallery-item"><img src="m.jpg" alt=""><div class="gallery-caption">Maintenance & inspections</div></div>
+          <div class="gallery-item"><img src="pn.jpg" alt=""><div class="gallery-caption">Intégration urbaine</div></div>
+          <div class="gallery-item"><img src="om.jpg" alt=""><div class="gallery-caption">Toiture industrielle</div></div>
+          <div class="gallery-item"><img src="m.jpg" alt=""><div class="gallery-caption">Raccordement au réseau</div></div>
+          <div class="gallery-item"><img src="pn.jpg" alt=""><div class="gallery-caption">Batteries & stockage</div></div>
+          <div class="gallery-item"><img src="m.jpg" alt=""><div class="gallery-caption">Inspection par drone</div></div>
+        </div>
+        <!-- marquee two lines under gallery -->
+        <div style="background:#0b1220;padding:10px;border-radius:0 0 12px 12px;margin-top:8px;color:#fff;">
+          <div class="marquee-wrap">
+            <div class="marquee-line">Nouvelles installations / Toitures résidentielles • Projets agricoles • Partenariats industriels • Maintenance garantie 5 ans — &nbsp;</div>
+            <div class="marquee-line two">Études gratuites • Simulation de production • Réduction jusqu'à 70% de votre facture • Contactez-nous pour un devis rapide — &nbsp;</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- TEMOIGNAGES -->
+<section id="temoignages" style="background:#f8f9fa;">
+  <div class="container">
+    <div class="text-center mb-4" data-aos="fade-up">
+      <h2 class="title-section">Témoignages</h2>
+      <p class="lead">Ce que disent nos clients</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-right">
+        <div class="testimonial text-center p-4 bg-white rounded shadow-sm">
+          <img src="pn.jpg" alt="Mme. A. Ben" class="testimonial-img mb-3">
+          <p>"Installation professionnelle et équipe réactive. Économies réelles sur la première facture."</p>
+          <strong>— Mme. A. Ben</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
+        <div class="testimonial text-center p-4 bg-white rounded shadow-sm">
+          <img src="om.jpg" alt="Société X" class="testimonial-img mb-3">
+          <p>"Suivi et monitoring excellents. Le système produit comme prévu."</p>
+          <strong>— Société X</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-left" data-aos-delay="240">
+        <div class="testimonial text-center p-4 bg-white rounded shadow-sm">
+          <img src="m.jpg" alt="M. K. Haddad" class="testimonial-img mb-3">
+          <p>"Equipe compétente et respect des délais — très satisfait du résultat."</p>
+          <strong>— M. K. Haddad</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- DERNIERS PROJETS -->
+  <section id="projets">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up"><h2 class="title-section">Derniers projets</h2><p class="lead">Projets récents que nous avons livrés</p></div>
+
+      <div class="projects-grid" data-aos="fade-up" data-aos-delay="120">
+        <div><img src="https://images.unsplash.com/photo-1563443094-bb60e4d9b024?auto=format&fit=crop&w=800&q=80" alt="" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"><h6 class="mt-2">Toiture résidentielle • Tunis</h6></div>
+        <div><img src="https://images.unsplash.com/photo-1581091215367-59ab6c19a9b2?auto=format&fit=crop&w=800&q=80" alt="" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"><h6 class="mt-2">Entrepôt industriel • Sfax</h6></div>
+        <div><img src="https://images.unsplash.com/photo-1594007654729-407eedc4be34?auto=format&fit=crop&w=800&q=80" alt="" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"><h6 class="mt-2">Micro-centrale • Gabès</h6></div>
+        <div><img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=80" alt="" style="width:100%;height:180px;object-fit:cover;border-radius:8px;"><h6 class="mt-2">Bâtiment commercial • Tunis</h6></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTUALITES (background change + time/date) -->
+  <section id="actualites" style="padding:48px 0;">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <h2 class="title-section">Actualités</h2>
+        <p class="lead">Dernières nouvelles et photos — fond d'actualité dynamique</p>
+      </div>
+
+      <div class="news-hero mb-4" id="newsHero">
+        <div class="news-bg active" style="background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="news-bg" style="background-image:url('https://images.unsplash.com/photo-1470766971687-9f31a6afee8a?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="news-bg" style="background-image:url('https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=1600&q=80');"></div>
+        <div class="news-content">
+          <h4 id="newsTitle" class="mb-2">General Énergie signe un partenariat stratégique</h4>
+          <p id="newsText">Nous avons signé un accord pour déployer des installations photovoltaïques dans la région.</p>
+          <div class="d-flex gap-3 align-items-center mt-3">
+            <div><i class="fa-regular fa-clock"></i> <span id="newsTime">--:--:--</span></div>
+            <div><i class="fa-regular fa-calendar"></i> <span id="newsDate">-- -- ----</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- list of news items small -->
+      <div class="row g-3">
+        <div class="col-md-4" data-aos="fade-up"><div class="p-3 border rounded"><strong>Nouvelle installation</strong><p class="mb-0">150 kW livrés ce mois.</p></div></div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="120"><div class="p-3 border rounded"><strong>Subvention</strong><p class="mb-0">Aide publique disponible pour particuliers.</p></div></div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="240"><div class="p-3 border rounded"><strong>Salon</strong><p class="mb-0">Nous serons au Salon de l'Énergie.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉQUIPE -->
+  <section id="equipe" style="background:#f8f9fa;">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up"><h2 class="title-section">Notre équipe</h2><p class="lead">Professionnels engagés et certifiés</p></div>
+      <div class="team-grid" data-aos="fade-up">
+        <div class="team-card"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" style="width:72px;height:72px;border-radius:50%;object-fit:cover"><h6 class="mt-2 mb-0">Leila</h6><small class="text-muted">Ingénieure projet</small></div>
+        <div class="team-card"><img src="https://images.unsplash.com/photo-1545996124-1aa2d6d0f4a7?auto=format&fit=crop&w=400&q=80" style="width:72px;height:72px;border-radius:50%;object-fit:cover"><h6 class="mt-2 mb-0">Amir</h6><small class="text-muted">Responsable technique</small></div>
+        <div class="team-card"><img src="https://images.unsplash.com/photo-1546525848-3ce03ca516f6?auto=format&fit=crop&w=400&q=80" style="width:72px;height:72px;border-radius:50%;object-fit:cover"><h6 class="mt-2 mb-0">Sana</h6><small class="text-muted">Chargée relation client</small></div>
+        <div class="team-card"><img src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=400&q=80" style="width:72px;height:72px;border-radius:50%;object-fit:cover"><h6 class="mt-2 mb-0">Rami</h6><small class="text-muted">Chef d'équipe</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLABORATEURS -->
+  <section id="collab" style="padding:48px 0;">
+    <div class="container">
+      <div class="text-center mb-3" data-aos="fade-up"><h2 class="title-section">Collaborateurs & Partenaires</h2></div>
+      <div class="d-flex gap-4 align-items-center justify-content-center flex-wrap" data-aos="fade-up" data-aos-delay="120">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Solar_panel_icon.svg" style="width:96px;height:48px;object-fit:contain;opacity:.9">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Wind_turbine_icon.svg" style="width:96px;height:48px;object-fit:contain;opacity:.9">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Battery_icon.svg" style="width:96px;height:48px;object-fit:contain;opacity:.9">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Energy_network_icon.svg" style="width:96px;height:48px;object-fit:contain;opacity:.9">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- footer -->
+<footer class="bg-midnight-blue text-white mt-5">
+  <div class="container py-5">
+    <div class="row">
+      <!-- À propos -->
+      <div class="col-md-3 mb-4">
+        <h3 class="mb-3">À propos</h3>
+        <p>Nous fournissons des services de qualité pour répondre à vos besoins et projets.</p>
+        <div class="d-flex gap-3">
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-twitter"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <!-- Liens rapides -->
+      <div class="col-md-3 mb-4">
+        <h3 class="mb-3">Liens rapides</h3>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Accueil</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Services</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Projets</a></li>
+          <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      <!-- Contact -->
+      <div class="col-md-3 mb-4">
+        <h3 class="mb-3">Contact</h3>
+        <p><a href="mailto:contact@entreprise.com" class="text-white text-decoration-none"><i class="fas fa-envelope me-2"></i> contact@entreprise.com</a></p>
+        <p><a href="tel:+21612345678" class="text-white text-decoration-none"><i class="fas fa-phone me-2"></i> +216 12 345 678</a></p>
+        <p><a href="#" target="_blank" class="text-white text-decoration-none"><i class="fas fa-map-marker-alt me-2"></i> 123 Rue Exemple, Tunis</a></p>
+      </div>
+      <!-- Développeur -->
+      <div class="col-md-3 mb-4">
+        <h3 class="mb-3">Développeur</h3>
+        <img src="https://via.placeholder.com/80" alt="Photo du développeur" class="rounded-circle mb-3">
+        <p><strong>Meya</strong></p>
+        <p><a href="mailto:meya@example.com" class="text-white text-decoration-none"><i class="fas fa-envelope me-2"></i> meya@example.com</a></p>
+        <p><a href="tel:+21698765432" class="text-white text-decoration-none"><i class="fas fa-phone me-2"></i> +216 98 765 432</a></p>
+        <div class="d-flex gap-3">
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-twitter"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" class="text-white"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+     <div class="text-center py-3 bg-midnight-blue-secondary">
+    &copy; 2025 Votre Entreprise. Tous droits réservés.
+  </div>
+</footer>
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

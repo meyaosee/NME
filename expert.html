@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nos Experts</title>
+<link rel="stylesheet" href="exemp.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header id="expert-slider">
+  <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1603415526960-f8f95b5f67d3?auto=format&fit=crop&w=1400&q=80');">
+    <div class="slide-content">
+      <h1>Alice Dupont</h1>
+      <p>Architecte en chef</p>
+    </div>
+  </div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80');">
+    <div class="slide-content">
+      <h1>Marc Leroy</h1>
+      <p>Ingénieur Civil</p>
+    </div>
+  </div>
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1400&q=80');">
+    <div class="slide-content">
+      <h1>Sophie Martin</h1>
+      <p>Chef de Projet</p>
+    </div>
+  </div>
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</header>
+<div class="container">
+  <h2 class="section-title show-on-scroll" style="text-align:center; color:#001f4d; margin-bottom:40px;">Experts de l'entreprise</h2>
+  <div class="experts-grid">
+
+    <div class="expert-card show-on-scroll">
+      <img src="https://images.unsplash.com/photo-1603415526960-f8f95b5f67d3?auto=format&fit=crop&w=700&q=80" alt="Expert 1">
+      <div class="expert-info">
+        <div class="expert-name">Alice Dupont</div>
+        <div class="expert-role">Architecte en chef</div>
+        <div class="expert-bio">Alice possède plus de 15 ans d'expérience dans la conception architecturale moderne et durable.</div>
+        <a href="#" class="contact-btn">Contacter</a>
+      </div>
+    </div>
+
+    <div class="expert-card show-on-scroll">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="Expert 2">
+      <div class="expert-info">
+        <div class="expert-name">Marc Leroy</div>
+        <div class="expert-role">Ingénieur Civil</div>
+        <div class="expert-bio">Expert en structures et matériaux, Marc supervise tous les projets de construction complexe.</div>
+        <a href="#" class="contact-btn">Contacter</a>
+      </div>
+    </div>
+
+    <div class="expert-card show-on-scroll">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80" alt="Expert 3">
+      <div class="expert-info">
+        <div class="expert-name">Sophie Martin</div>
+        <div class="expert-role">Chef de Projet</div>
+        <div class="expert-bio">Sophie coordonne les équipes et s'assure que chaque projet respecte les délais et le budget.</div>
+        <a href="#" class="contact-btn">Contacter</a>
+      </div>
+    </div>
+
+    <div class="expert-card show-on-scroll">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Expert 4">
+      <div class="expert-info">
+        <div class="expert-name">Julien Moreau</div>
+        <div class="expert-role">Consultant en Design</div>
+        <div class="expert-bio">Julien apporte une expertise en design d'intérieur et aménagement fonctionnel.</div>
+        <a href="#" class="contact-btn">Contacter</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Notre Entreprise. Tous droits réservés.
+</footer>
+
+<script>
+// SCROLL ANIMATION
+const scrollElements = document.querySelectorAll('.show-on-scroll');
+const elementInView = (el, dividend=1)=>el.getBoundingClientRect().top<=(window.innerHeight||document.documentElement.clientHeight)/dividend;
+const displayScrollElement = el=>el.classList.add('visible');
+const handleScrollAnimation = ()=>{
+  scrollElements.forEach(el=>{ if(elementInView(el,1.25)){displayScrollElement(el);} });
+};
+window.addEventListener('scroll',handleScrollAnimation);
+window.addEventListener('load',handleScrollAnimation);
+// SLIDER AUTOMATIQUE
+const slides = document.querySelectorAll('#expert-slider .slide');
+const dots = document.querySelectorAll('#expert-slider .dot');
+let currentSlide = 0;
+
+const nextSlide = () => {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = (currentSlide+1)%slides.length;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+setInterval(nextSlide,5000);
+
+dots.forEach((dot,index)=>{
+  dot.addEventListener('click',()=>{
+    slides[currentSlide].classList.remove('active');
+    dots[currentSlide].classList.remove('active');
+    currentSlide=index;
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>

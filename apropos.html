@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos</title>
+  <link rel="stylesheet" href="exemp.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>À propos de notre entreprise</h1>
+  </header>
+
+  <div class="container">
+
+    <h2 class="section-title show-on-scroll">Notre Mission, Vision & Histoire</h2>
+
+    <div class="accordion show-on-scroll">
+      <div class="accordion-header">
+        Mission
+        <span class="accordion-sign">+</span>
+      </div>
+      <div class="accordion-content">
+        <p>Notre mission est de fournir des solutions innovantes et durables, respectant les standards les plus élevés, tout en créant de la valeur pour nos clients.</p>
+      </div>
+    </div>
+
+    <div class="accordion show-on-scroll">
+      <div class="accordion-header">
+        Vision
+        <span class="accordion-sign">+</span>
+      </div>
+      <div class="accordion-content">
+        <p>Notre vision est de devenir un leader reconnu dans notre secteur, en transformant nos idées en projets concrets et à impact positif pour la société.</p>
+      </div>
+    </div>
+
+    <div class="accordion show-on-scroll">
+      <div class="accordion-header">
+        Histoire
+        <span class="accordion-sign">+</span>
+      </div>
+      <div class="accordion-content">
+        <p>Fondée il y a plus de 10 ans, notre entreprise a commencé comme une start-up ambitieuse, avec la volonté d'innover et d'avoir un impact réel dans son secteur.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title show-on-scroll">Nos Projets</h2>
+
+    <div class="image-section show-on-scroll">
+      <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjEyOXwwfDF8c2VhcmNofDF8fGNvbnN0cnVjdGlvbiUyMG9mZmljZXxlbnwwfHx8fDE2OTY2NzcwNjV8&ixlib=rb-4.0.3&q=80&w=700" alt="Projet 1">
+      <img src="https://images.unsplash.com/photo-1555529669-5f3fcd7a0e07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjEyOXwwfDF8c2VhcmNofDF8fGNvbnN0cnVjdGlvbiUyMG9mZmljZXxlbnwwfHx8fDE2OTY2NzcwNjV8&ixlib=rb-4.0.3&q=80&w=700" alt="Projet 2">
+      <img src="https://images.unsplash.com/photo-1597921631598-0e0a0c97c724?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjEyOXwwfDF8c2VhcmNofDF8fGNvbnN0cnVjdGlvbiUyMG9mZmljZXxlbnwwfHx8fDE2OTY2NzcwNjV8&ixlib=rb-4.0.3&q=80&w=700" alt="Projet 3">
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Notre Entreprise. Tous droits réservés.
+  </footer>
+
+  <script>
+    // Accordéon
+    const accordions = document.querySelectorAll('.accordion');
+    accordions.forEach(acc => {
+      acc.addEventListener('click', () => {
+        acc.classList.toggle('active');
+        const sign = acc.querySelector('.accordion-sign');
+        sign.textContent = acc.classList.contains('active') ? '-' : '+';
+      });
+    });
+
+    // Scroll animation
+    const scrollElements = document.querySelectorAll('.show-on-scroll');
+
+    const elementInView = (el, dividend = 1) => {
+      const elementTop = el.getBoundingClientRect().top;
+      return elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend;
+    };
+
+    const displayScrollElement = (element) => {
+      element.classList.add('visible');
+    };
+
+    const hideScrollElement = (element) => {
+      element.classList.remove('visible');
+    };
+
+    const handleScrollAnimation = () => {
+      scrollElements.forEach(el => {
+        if(elementInView(el, 1.25)){
+          displayScrollElement(el);
+        }
+      });
+    };
+
+    window.addEventListener('scroll', handleScrollAnimation);
+  </script>
+
+</body>
+</html>
